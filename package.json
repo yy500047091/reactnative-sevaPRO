@@ -1,0 +1,18 @@
+{
+  "name": "serveease-monorepo",
+  "version": "1.0.0",
+  "description": "ServeEase Fullstack Home Services Marketplace Platform",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "apps/admin-dashboard",
+    "apps/customer-app",
+    "apps/worker-app"
+  ],
+  "scripts": {
+    "backend:dev": "cd backend && npm run dev",
+    "admin:dev": "cd apps/admin-dashboard && npm run dev",
+    "db:up": "docker-compose up -d",
+    "db:down": "docker-compose down"
+  }
+}
